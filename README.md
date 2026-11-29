@@ -81,7 +81,7 @@ ordinary cut, which pins the limiter down permanently.
 
 ### Schedule
 
-By default the whole thing only runs between 10 pm and 6 am; outside that it
+By default the whole thing only runs between 8 pm and 6 am; outside that it
 turns itself off. The window can be set to any custom times, or to all day.
 Nothing fires when the clock crosses the edge, so the content script polls it
 every two seconds and switches over without needing a page reload.
@@ -92,7 +92,7 @@ Three presets to start from: **Gentle**, **Night** (default), **Strict**.
 
 | Setting | What it does |
 |---|---|
-| **Schedule** | 10 pm - 6 am, custom hours, or all day. Off outside the window. |
+| **Schedule** | 8 pm - 6 am, custom hours, or all day. Off outside the window. |
 | **Selective / Whole frame** | Per-pixel ceiling, or an even global dim. |
 | **Brightness ceiling** | How dark white is allowed to get. |
 | **White strictness** | How much a trace of colour exempts a pixel. Lower it to bring off-white down too. |

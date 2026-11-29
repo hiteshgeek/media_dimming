@@ -1,6 +1,6 @@
 const DEFAULTS = {
   enabled: true, mode: 'clip', testMode: false,
-  schedule: 'night', startMin: 22 * 60, endMin: 6 * 60,
+  schedule: 'night', startMin: 20 * 60, endMin: 6 * 60,
   dimPages: true, pageMode: 'dark', skipDark: true, pageLevel: 0.72, pageCeiling: 0.45, siteOff: [],
   hardCeiling: 0.28, clipStrength: 1.0, areaComp: 0.55, flashCeil: 0.45,
   maxContrast: 3, minCeiling: 0.10, clipEngine: 'filter',
@@ -43,7 +43,7 @@ const SLIDERS = {
 
 const $ = id => document.getElementById(id);
 
-const NIGHT_START = 22 * 60, NIGHT_END = 6 * 60;
+const NIGHT_START = 20 * 60, NIGHT_END = 6 * 60;
 const hhmm = m => String(Math.floor(m / 60) % 24).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
 const pretty = m => {
   const h = Math.floor(m / 60) % 24, mi = m % 60;

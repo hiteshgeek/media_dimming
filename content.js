@@ -37,8 +37,8 @@
     pageLevel: 0.72,    // uniform brightness. Below ~0.65 body text stops being legible
     pageCeiling: 0.45,  // ceiling used by whites-only page mode
     siteOff: [],        // hostnames to leave alone
-    schedule: 'night',  // 'night' = 22:00-06:00 | 'custom' = startMin..endMin | 'always'
-    startMin: 22 * 60,  // minutes past midnight, local time
+    schedule: 'night',  // 'night' = 20:00-06:00 | 'custom' = startMin..endMin | 'always'
+    startMin: 20 * 60,  // minutes past midnight, local time
     endMin: 6 * 60,
     mode: 'clip',       // 'clip' = per-pixel ceiling | 'dim' = global brightness
     testMode: false,
@@ -86,7 +86,7 @@
   const clamp = (x, lo, hi) => (x < lo ? lo : x > hi ? hi : x);
   const root = document.documentElement;
 
-  const NIGHT_START = 22 * 60, NIGHT_END = 6 * 60;
+  const NIGHT_START = 20 * 60, NIGHT_END = 6 * 60;
 
   // YouTube gets the per-frame video pipeline; everywhere else gets the veil.
   // Running both on YouTube would dim it twice.

@@ -2,7 +2,7 @@
 // There is exactly one set of defaults; Reset returns here.
 const FACTORY = {
   mode: 'clip',
-  schedule: 'night', startMin: 22 * 60, endMin: 6 * 60,
+  schedule: 'night', startMin: 20 * 60, endMin: 6 * 60,
   dimPages: true, pageMode: 'dark', skipDark: true, pageLevel: 0.72, pageCeiling: 0.45,
   hardCeiling: 0.28, clipStrength: 1.0, areaComp: 0.55,
   maxContrast: 3, minCeiling: 0.10, clipEngine: 'filter', flashCeil: 0.45,
